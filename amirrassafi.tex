@@ -61,9 +61,9 @@
 %	MAJOR RESEARCH PROJECT
 %----------------------------------------------------------------------------------------
 
-\section{Me}
+\section{Profile}
 
-I am passionate about CS, CE, AI, specifically in distributed systems. I am driven to find simplest creative  solutions to complex problems.
+I am a software engineer and technical leader passionate about computer science, computer engineering, and distributed systems. I shape customer-driven system and product visions, design effective team topologies, and build pragmatic processes that improve culture, engagement, and team maturity without sacrificing velocity.
 
 \medskip % Extra vertical whitespace before the next section
 
@@ -93,11 +93,13 @@ I am passionate about CS, CE, AI, specifically in distributed systems. I am driv
 
 \position
 {Technical Lead}
-{Nov 2024 - Jan 2026}
+{Jan 2026 - Current}
 {
 
-	\item Introduced an AI-first platform contract and led the infrastructure migration to Kubernetes, reducing infrastructure costs by \textbf{20\%} and cutting service deployment time from \textbf{10 hours} to \textbf{2 hours} (\textbf{5x faster}).
-	\item Introduced a cloud cost-tracking system, reducing cloud costs by up to \textbf{40\%} and enabling AI-driven cost monitoring.
+	\item Introduced a \textbf{platform contract} that \textbf{standardized} service introduction through simple manifests and shared components such as ESO, KEDA, and monitoring. This \textbf{reduced infra costs} by \textbf{20\%} and cut the time required to introduce a new service from \textbf{10 hours} to \textbf{2 hours} (\textbf{5x faster}), with AI compatibility built in from the start.
+	\item Improved utilization of Secret Manager, Dataflow, Cloud Run, and Datastream, reducing cloud costs by up to \textbf{40\%}. Defined a cloud-cost strategy with tracking and guardrails, \textbf{reducing cloud-provider dependency and vendor lock-in}. Built workload and cost models from \textbf{two years} of historical usage and regression analysis to shape an annual cloud-commitment contract around system demand.
+	\item Led the strategic shift from service choreography to workflow orchestration with \textbf{Temporal}, establishing a reliable, durable, polyglot foundation for cross-service state management and production agents. This reduced process-debugging time from \textbf{10--15 minutes} to under \textbf{1 minute} and enabled AI-integrated workflows.
+	\item Contributed to hiring and strategic planning, shaping team composition and technical priorities around product goals.
 
 
 }
@@ -109,8 +111,10 @@ I am passionate about CS, CE, AI, specifically in distributed systems. I am driv
 {Nov 2024 - Jan 2026}
 {
 	
-	\item Introduced Elasticsearch, reducing p99 latency from \textbf{15s} to \textbf{100ms}.
+	\item Introduced \href{https://medium.com/@amir.rassafi/running-search-from-postgresql-pg-trgm-to-elasticsearch-bm25-5e78f23a0a7b}{\textbf{Elasticsearch}} for search and indexing, reducing p99 latency from \textbf{15s} to \textbf{100ms}.
 	\item Improved the scraper system to process \textbf{1M} items within \textbf{1 week}, up from \textbf{100k}.
+	\item Migrated observability from the \textbf{New Relic SDK} to \textbf{OpenTelemetry}, reducing vendor lock-in and keeping the platform portable across monitoring providers.
+	\item Introduced application-level \textbf{rate limiting} and throttling to reduce the risk of being limited by third-party APIs, supported by a \href{https://ratelimiter-simulator.amir-rassafi.workers.dev/}{rate-limiting simulator} for testing and tuning.
 }
 
 
@@ -129,45 +133,8 @@ I am passionate about CS, CE, AI, specifically in distributed systems. I am driv
 	\item Contributed to analytics and core services based on \textbf{Python, GO, VueJs} to improve performances and expand functionalities.
 }
 %------------------------------------------------
-\vspace{5pt}
-\company
-{https://en.wikipedia.org/wiki/Digikala}
-{Digikala}
-{\href{https://about.digikala.com/en/reports/digikala1401/}{Ecommerce with 41.5M MAU}}
 
-\position
-{Head Of Tech}
-{May 2022 - Nov 2023}
-{
-	
-	\item Directed the team in transitioning \textbf{Inventory} and \textbf{Shipping services} from a monolithic application to \textbf{microservices} architecture, managing over \textbf{100,000 requests per second (RPS)}.
-	%\item Designed and implemented the \textbf{Outbox pattern} using MySQL within our Core module to ensure consistent event emission.
-	\item Benchmarked and optimized \textbf{Temporal} to handle over \textbf{1k TPS} using \textbf{GO} and \textbf{PHP}.
-	\item Led and mentored a team of \textbf{5 squads} (
-	\textbf{4-6} members each) in both \textbf{technical} and \textbf{architectural} directions.
-	\item Developed the core platform for \textbf{logistics-as-a-service}, handling \textbf{100k} parcel deliveries per day.
-	\item Conducted \textbf{business strategy} reviews to ensure optimal capacity and \textbf{infrastructure compatibility}.
 
-}
-
-\position
-{Tech Lead}
-{Jun 2021 - May 2022}
-{
-\item Developed a \textbf{backtesting platform} with \textbf{Python} and \textbf{AsyncIO} to optimize warehousing, reduce costs, and enhance system analysis.
-%	\item Initiated and implemented an inventory engine for warehouses, efficiently managing over \textbf{100 million} records.
-	\item Refactored the fulfillment pick module, handling \textbf{1M RPD}, resulting in a \textbf{30\%} reduction in response time.
-}
-
-\position
-{Senior Software Engineer}
-{Jan 2020 - Jun 2021}
-{
-\item Re-architected task assignment to optimize job distribution over VMs.
-\item Improved uptime(99.5\% to 99.99\%) and scalability of \textbf{Memcached} cluster by adding \textbf{Mcrouter} for connection pooling and replication.
-\item Improved \textbf{Elasticsearch indexer} performance by adding a \textbf{cache layer}, reducing index time from 120ms to 20ms per document.
-\item Contributed to the in-house \textbf{ORM} to enhance integration with queue and cache.
-}
 
 
 
@@ -230,9 +197,9 @@ I am passionate about CS, CE, AI, specifically in distributed systems. I am driv
 	\qualificationentrymajorminor
 		{2013 -- 2018} % Duration
 		{Bachler of Science} % Degree
-		{GPA 3.81/4}
+		{GPA \textbf{3.81/4}}
 		{Electrical Engineering}
-		{GPA 3.82/4}
+		{GPA \textbf{3.82/4}}
 		{Computer Engineering}
 		{\href{https://aut.ac.ir/EN}{Amirkabir University}} % Institution
 	%------------------------------------------------
@@ -240,7 +207,7 @@ I am passionate about CS, CE, AI, specifically in distributed systems. I am driv
 	\qualificationentry
 		{2006 -- 2013} % Duration
 		{School of Mathmatics} % Degree
-		{Score 18.05/20} % Honors, achievements or distinctions (e.g. first class honors)
+		{Score \textbf{18.05/20}} % Honors, achievements or distinctions (e.g. first class honors)
 		{} % Department
 		{\href{https://www.linkedin.com/school/iransampad/}{Nodet(Sampad)
 		}} % Institution
@@ -267,7 +234,7 @@ I am passionate about CS, CE, AI, specifically in distributed systems. I am driv
 	
 	%------------------------------------------------
 	
-	\tableentry{2018}{\textbf{Ranked 6th} over 35 talented students}{}
+	\tableentry{2018}{\textbf{Ranked 6th} over \textbf{35} talented students}{}
 	\tableentry{}{\textit{\href{https://aut.ac.ir/EN}{Amirkabir University of Technology}}}{spaceafter}
 	
 	%------------------------------------------------
@@ -276,7 +243,7 @@ I am passionate about CS, CE, AI, specifically in distributed systems. I am driv
 	\tableentry{}{\textit{\href{https://aut.ac.ir/EN}{Amirkabir University of Technology}}}{spaceafter}
 	
 		
-	\tableentry{2013}{\textbf{\textbf{Ranked 700} over 250,000}}{}
+	\tableentry{2013}{\textbf{\textbf{Ranked 700} over \textbf{250,000}}}{}
 	\tableentry{}{\textit{\href{https://en.wikipedia.org/wiki/Iranian_University_Entrance_Exam}{Iran University Entrance Exam}}}{spaceafter}
 	
 			
@@ -326,7 +293,7 @@ I am passionate about CS, CE, AI, specifically in distributed systems. I am driv
 	}
 		\vspace{2pt}
 	\item{
-		{\textbf{Frameworks}: Python FastAPI, Python Django, GoLang Gin - PHP Laravel and Symfony Framework - React/Vue }
+		{\textbf{Frameworks}: FastAPI, Django, GoLang Gin, PHP Laravel and Symfony Framework, React/Vue }
 	}
 		\vspace{2pt}
 	\item{
@@ -334,7 +301,7 @@ I am passionate about CS, CE, AI, specifically in distributed systems. I am driv
 	}
 		\vspace{2pt}
 	\item{
-		{\textbf{Containerization}: Docker, Swarm, Kubernetes, LXC }
+		{\textbf{Containerization}: Docker, Swarm, \textbf{Kubernetes (K8s)}, LXC }
 	}
 		\vspace{2pt}
 	\item{
@@ -350,7 +317,7 @@ I am passionate about CS, CE, AI, specifically in distributed systems. I am driv
 }
 	\vspace{2pt}
 	\item{
-		\textbf{Cloud} Familiar with AWS, GCP
+		\textbf{Cloud}: GCP; familiar with AWS
 	}
 \end{tightitemize}
 
@@ -360,6 +327,39 @@ I am passionate about CS, CE, AI, specifically in distributed systems. I am driv
 \end{paracol} % End two-column mode
 
 \clearpage
+
+\par\noindent{\large\href{https://en.wikipedia.org/wiki/Digikala}{Digikala}}\small\space | \href{https://about.digikala.com/en/reports/digikala1401/}{Ecommerce with \textbf{41.5M MAU}}\par\vspace{4pt}
+
+\position
+{Head Of Tech}
+{May 2022 - Nov 2023}
+{
+\item Directed the team in transitioning \textbf{Inventory} and \textbf{Shipping services} from a monolithic application to \textbf{microservices} architecture, managing over \textbf{100,000 requests per second (RPS)}.
+%\item Designed and implemented the \textbf{Outbox pattern} using MySQL within our Core module to ensure consistent event emission.
+\item Benchmarked and optimized \textbf{Temporal} to handle over \textbf{1k TPS} using \textbf{GO} and \textbf{PHP}.
+\item Led and mentored a team of \textbf{5 squads} (\textbf{4--6} members each) in both \textbf{technical} and \textbf{architectural} directions.
+\item Developed the core platform for \textbf{logistics-as-a-service}, handling \textbf{100k} parcel deliveries per day.
+\item Conducted \textbf{business strategy} reviews to ensure optimal capacity and \textbf{infrastructure compatibility}.
+}
+
+\position
+{Tech Lead}
+{Jun 2021 - May 2022}
+{
+\item Developed a \textbf{backtesting platform} with \textbf{Python} and \textbf{AsyncIO} to optimize warehousing, reduce costs, and enhance system analysis.
+%\item Initiated and implemented an inventory engine for warehouses, efficiently managing over \textbf{100 million} records.
+\item Refactored the fulfillment pick module, handling \textbf{1M RPD}, resulting in a \textbf{30\%} reduction in response time.
+}
+
+\position
+{Senior Software Engineer}
+{Jan 2020 - Jun 2021}
+{
+\item Re-architected task assignment to optimize job distribution over VMs.
+\item Improved uptime(\textbf{99.5\%} to \textbf{99.99\%}) and scalability of \textbf{Memcached} cluster by adding \textbf{Mcrouter} for connection pooling and replication.
+\item Improved \textbf{Elasticsearch indexer} performance by adding a \textbf{cache layer}, reducing index time from \textbf{120ms} to \textbf{20ms} per document.
+\item Contributed to the in-house \textbf{ORM} to enhance integration with queue and cache.
+}
 
 \begin{samepage}
 \position
